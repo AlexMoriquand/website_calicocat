@@ -1,6 +1,6 @@
 # Chaton tricolore 3D
 
-Un chaton tricolore en 3D, avec sa fourrure, qu'on peut faire tourner dans le navigateur. Il est **sculpté et peint uniquement par le code** : pas de fichier 3D, pas d'image, pas de bibliothèque. Juste du JavaScript et du WebGL 2.
+Un chaton tricolore en 3D, avec sa fourrure, qu'on peut faire tourner dans le navigateur. Il est **sculpté et peint uniquement par le code** : pas de fichier 3D, pas d'image, pas de bibliothèque. Juste du JavaScript et du  WebGL 2.
 
 ![Aperçu du chaton](docs/apercu.png)
 
